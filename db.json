@@ -1,0 +1,284 @@
+{
+  "foods": [
+    {
+      "category": "Pizza",
+      "items": [       
+        {
+          "id": 1,
+          "name": "Garlic Pizza",
+          "price": 220,
+          "image": "./p1.jpg",
+          "details": "Garlic flavored pizza with cheese"
+        },
+        {
+          "id": 2,
+          "name": "Tomato Pizza",
+          "price": 200,
+          "image": "/p2.jpg",
+          "details": "Fresh tomato base pizza"
+        },
+        {
+          "id": 3,
+          "name": "Chicken Pizza",
+          "price": 280,
+          "image": "/p3.jpg",
+          "details": "Loaded chicken pizza"
+        },
+        {
+          "id": 4,
+          "name": "Beef Pizza",
+          "price": 300,
+          "image": "/p4.jpg",
+          "details": "Spicy beef pizza"
+        }
+      ]
+    },
+    {
+
+      "category": "Burgers",
+      "items": [
+        
+    
+        {
+          "id": 5,
+          "name": "One Layer Burger",
+          "price": 120,
+          "image": "/b1.jpg",
+          "details": "Simple single layer burger"
+        },
+        {
+          "id": 6,
+          "name": "Chicken Burger",
+          "price": 160,
+          "image": "/b2.jpg",
+          "details": "Crispy chicken patty burger"
+        },
+        {
+          "id": 7,
+          "name": "Cheese Burger",
+          "price": 180,
+          "image": "/b33.jpg",
+          "details": "Cheesy classic burger"
+        },
+        {
+          "id": 8,
+          "name": "Double Patty Burger",
+          "price": 220,
+          "image": "/b4.jpg",
+          "details": "Double layer juicy burger"
+        }
+      ]
+    },
+    {
+      "category": "French Fries",
+      
+      "items": [
+        
+        {
+          "id": 9,
+          "name": "Classic Fries",
+          "price": 80,
+          "image": "/f1.jpg",
+          "details": "Classic salted fries"
+        },
+        {
+          "id": 10,
+          "name": "Cheese Fries",
+          "price": 120,
+          "image": "/f2.jpg",
+          "details": "Fries topped with cheese"
+        },
+        {
+          "id": 11,
+          "name": "Peri Peri Fries",
+          "price": 110,
+          "image": "/f3.jpg",
+          "details": "Spicy peri peri fries"
+        },
+        {
+          "id": 12,
+          "name": "Popcorn Fries",
+          "price": 130,
+          "image": "/f4.jpg",
+          "details": "Spicy popcorn fries"
+        }
+      ]
+    },
+    {
+      "category": "Sandwiches",
+      
+      "items": [
+       
+        {
+          "id": 13,
+          "name": "Veg Sandwich",
+          "price": 90,
+          "image": "/s1.jpg",
+          "details": "Healthy veg sandwich"
+        },
+        {
+          "id": 14,
+          "name": "Chicken Sandwich",
+          "price": 140,
+          "image": "/s2.jpg",
+          "details": "Grilled chicken sandwich"
+        },
+        {
+          "id": 15,
+          "name": "Beef Sandwich",
+          "price": 160,
+          "image": "/s3.jpg",
+          "details": "Grilled beef sandwich"
+        },
+        {
+          "id": 16,
+          "name": "Egg Sandwich",
+          "price": 40,
+          "image": "/s4.jpg",
+          "details": "Grilled Egg sandwich"
+        }
+      ]
+    },
+    {
+       "category": "Fried Chicken",
+      
+      "items": [
+       
+        {
+          "id": 17,
+          "name": "Chicken Wings",
+          "price": 180,
+          "image": "/c1.jpg",
+          "details": "Spicy chicken wings"
+        },
+        {
+          "id": 18,
+          "name": "Chicken Popcorn",
+          "price": 150,
+          "image": "/c2.jpg",
+          "details": "Crispy chicken popcorn"
+        },
+        {
+          "id": 19,
+          "name": "Chicken Nuggets",
+          "price": 100,
+          "image": "/c3.jpg",
+          "details": "Crispy chicken nuggets"
+        },
+        {
+          "id": 20,
+          "name": "KFC",
+          "price": 50,
+          "image": "/c4.jpg",
+          "details": "Crispy chicken KFC"
+        }
+      ]
+    },
+    {
+      "category": "Rolls",
+     
+      "items": [
+      
+        {
+          "id": 21,
+          "name": "Egg Roll",
+          "price": 90,
+          "image": "/r1.jpg",
+          "details": "Egg filled roll"
+        },
+        {
+          "id": 22,
+          "name": "Chicken Roll",
+          "price": 130,
+          "image": "/r2.jpg",
+          "details": "Chicken stuffed roll"
+        },
+        {
+          "id": 23,
+          "name": "Beef Roll",
+          "price": 130,
+          "image": "/r3.jpg",
+          "details": "Beef stuffed roll"
+        },
+        {
+          "id": 24,
+          "name": "Mutton Roll",
+          "price": 130,
+          "image": "/r4.jpg",
+          "details": "Mutton stuffed roll"
+        }
+      ]
+    },
+    {
+      "category": "Momos",
+          "items": [
+          {
+          "id": 25,
+          "name": "Veg Momos",
+          "price": 100,
+          "image": "/m1.jpg",
+          "details": "Steamed veg momos"
+        },
+        {
+          "id": 26,
+          "name": "Chicken Momos",
+          "price": 140,
+          "image": "/m2.jpg",
+          "details": "Juicy chicken momos"
+        },
+        {
+          "id": 27,
+          "name": "Beef Momos",
+          "price": 140,
+          "image": "/m3.jpg",
+          "details": "Juicy beef momos"
+        },
+        {
+          "id": 28,
+          "name": "Mutton Momos",
+          "price": 160,
+          "image": "/m4.jpg",
+          "details": "Juicy mutton momos"
+        }
+      ]
+    },
+    {
+       
+      "category": "Drinks",
+      
+      "items": [
+       
+        {
+          "id": 29,
+          "name": "Cold Drink",
+          "price": 50,
+          "image": "/d1.jpg",
+          "details": "Chilled soft drink"
+        },
+        {
+          "id": 30,
+          "name": "Milk Shake",
+          "price": 120,
+          "image": "/d2.jpg",
+          "details": "Thick creamy milkshake"
+        },
+        {
+          "id": 31,
+          "name": "Falooda",
+          "price": 110,
+          "image": "/d3.jpg",
+          "details": "Thick creamy falooda"
+        },
+        {
+          "id": 32,
+          "name": "Mojito",
+          "price": 100,
+          "image": "/d4.jpg",
+          "details": "Refreshing mojito"
+        }
+      ]
+    }
+  ]
+}
+
+
